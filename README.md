@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <h1>Hi, I'm Tama-ID 👋</h1>
@@ -7,13 +6,27 @@
 
 <img src="https://raw.githubusercontent.com/rhmdprtma/rhmdprtma/main/mr-tamaaa-desk.gif" width="100%" alt="Tama-ID Desk Animation" />
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=rhmdprtma&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" alt="Profile Views" />
-</p>
+<br />
+
+<img src="https://komarev.com/ghpvc/?username=rhmdprtma&label=PROFILE+VIEWS&color=8A2BE2&style=for-the-badge" alt="Profile Views" />
+
+</div>
 
 ---
 
+<div align="center">
+
 <img src="https://raw.githubusercontent.com/rhmdprtma/rhmdprtma/main/java.gif" width="100%" alt="Java Animation" />
+
+</div>
+
+---
+
+## 💻 CURRENTLY CODING
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/rhmdprtma/rhmdprtma/main/mr_tamaaa_typing.gif" width="100%" alt="Mr.Tamaaa Typing Animation" />
 
 </div>
 
@@ -23,7 +36,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rhmdprtma/rhmdprtma/main/mr_tamaaa_typing.gif" width="100%" alt="Mr.Tamaaa Typing Animation" />
+### Explorer | Builder | Learner
 
 </div>
 
@@ -50,25 +63,25 @@ I'm **Tama-ID**, a technology enthusiast who enjoys exploring, building, and lea
 <div align="center">
 
 <a href="https://www.instagram.com/mctamaaa">
-  <img src="https://cdn.simpleicons.org/instagram/E4405F" width="35" alt="Instagram" />
+  <img src="https://cdn.simpleicons.org/instagram/E4405F" width="40" alt="Instagram" />
 </a>
-&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;
 <a href="https://www.tiktok.com/@mctama">
-  <img src="https://cdn.simpleicons.org/tiktok/FFFFFF" width="35" alt="TikTok" />
+  <img src="https://cdn.simpleicons.org/tiktok/FFFFFF" width="40" alt="TikTok" />
 </a>
-&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;
 <a href="https://wa.me/6285393659857?text=hai%20tamaaa">
-  <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="35" alt="WhatsApp" />
+  <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="40" alt="WhatsApp" />
 </a>
-&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;
 <a href="https://on.soundcloud.com/D6Y0e8IX6a70Tyxytt">
-  <img src="https://cdn.simpleicons.org/soundcloud/FF3300" width="35" alt="SoundCloud" />
+  <img src="https://cdn.simpleicons.org/soundcloud/FF3300" width="40" alt="SoundCloud" />
 </a>
 
 <br /><br />
 
 <a href="https://github.com/rhmdprtma">
-  <img src="https://img.shields.io/badge/GitHub-rhmdprtma-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GITHUB-RHMDPRTMA-181717?style=for-the-badge&logo=github" alt="GitHub Tama-ID" />
 </a>
 
 </div>
@@ -89,13 +102,33 @@ I'm **Tama-ID**, a technology enthusiast who enjoys exploring, building, and lea
 
 <div align="center">
 
-<a href="https://github.com/rhmdprtma?tab=repositories">
+<a href="https://github.com/rhmdprtma/TamaBotWa">
   <img src="https://img.shields.io/badge/EXPLORE-MY%20REPOSITORIES-8A2BE2?style=for-the-badge&logo=github" alt="Explore My Repositories" />
 </a>
 
-<p>
-  Check out my repositories and discover the projects I'm working on.
-</p>
+<br /><br />
+
+### 🎹 PIANO PRO Hybrid Edition
+
+An interactive piano project built for the web.
+
+<a href="https://github.com/rhmdprtma?tab=repositories">
+  <img src="https://img.shields.io/badge/VIEW-PROJECT-181717?style=for-the-badge&logo=github" alt="View Piano Project" />
+</a>
+
+<br /><br />
+
+### 🤖 TamaBotWa
+
+A WhatsApp bot project with various automation features.
+
+<a href="https://github.com/rhmdprtma?tab=repositories">
+  <img src="https://img.shields.io/badge/VIEW-PROJECT-181717?style=for-the-badge&logo=github" alt="View TamaBotWa Project" />
+</a>
+
+<br /><br />
+
+<i>Building projects, exploring technology, and turning ideas into reality.</i>
 
 </div>
 
@@ -129,11 +162,9 @@ I'm **Tama-ID**, a technology enthusiast who enjoys exploring, building, and lea
 
 ### ✨ Thanks for visiting my profile!
 
-<p>
-  <i>Keep exploring. Keep building. Keep learning.</i>
-</p>
+<i>Keep exploring. Keep building. Keep learning.</i>
 
-<br />
+<br /><br />
 
 © 2026 **Rahmad Pratama (Tama-ID)**
 
