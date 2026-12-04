@@ -63,25 +63,27 @@ I'm **Tama-ID**, a technology enthusiast who enjoys exploring, building, and lea
 <div align="center">
 
 <a href="https://www.instagram.com/mctamaaa">
-  <img src="https://cdn.simpleicons.org/instagram/E4405F" width="40" alt="Instagram" />
+  <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
-&nbsp;&nbsp;&nbsp;
+&nbsp;
 <a href="https://www.tiktok.com/@mctama">
-  <img src="https://cdn.simpleicons.org/tiktok/FFFFFF" width="40" alt="TikTok" />
+  <img src="https://img.shields.io/badge/TIKTOK-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
 </a>
-&nbsp;&nbsp;&nbsp;
+
+<br /><br />
+
 <a href="https://wa.me/6285393659857?text=hai%20tamaaa">
-  <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="40" alt="WhatsApp" />
+  <img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
 </a>
-&nbsp;&nbsp;&nbsp;
+&nbsp;
 <a href="https://on.soundcloud.com/D6Y0e8IX6a70Tyxytt">
-  <img src="https://cdn.simpleicons.org/soundcloud/FF3300" width="40" alt="SoundCloud" />
+  <img src="https://img.shields.io/badge/SOUNDCLOUD-FF3300?style=for-the-badge&logo=soundcloud&logoColor=white" alt="SoundCloud" />
 </a>
 
 <br /><br />
 
 <a href="https://github.com/rhmdprtma">
-  <img src="https://img.shields.io/badge/GITHUB-RHMDPRTMA-181717?style=for-the-badge&logo=github" alt="GitHub Tama-ID" />
+  <img src="https://img.shields.io/badge/GITHUB-RHMDPRTMA-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Tama-ID" />
 </a>
 
 </div>
@@ -102,24 +104,20 @@ I'm **Tama-ID**, a technology enthusiast who enjoys exploring, building, and lea
 
 <div align="center">
 
-### 🤖 TamaBotWa
+### 🌐 tamayanaofficial
 
-<img src="https://img.shields.io/badge/WhatsApp-Automation%20Bot-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="TamaBotWa WhatsApp Bot" />
+<a href="https://github.com/rhmdprtma/tamayanaofficial">
+  <img src="https://img.shields.io/badge/PERSONAL-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="tamayanaofficial Repository" />
+</a>
 
 <p>
-A WhatsApp bot project with various automation features.
+A project by Tama-ID.
 </p>
 
 <br />
 
-<a href="https://github.com/rhmdprtma/TamaBotWa">
-  <img src="https://img.shields.io/badge/VIEW-TamaBotWa-181717?style=for-the-badge&logo=github&logoColor=white" alt="View TamaBotWa Repository" />
-</a>
-
-<br /><br />
-
-<a href="https://github-readme-stats.vercel.app/api/pin/?username=rhmdprtma&repo=TamaBotWa&theme=tokyonight&hide_border=true">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rhmdprtma&repo=TamaBotWa&theme=tokyonight&hide_border=true" alt="TamaBotWa Repository Card" />
+<a href="https://github.com/rhmdprtma/tamayanaofficial">
+  <img src="https://img.shields.io/badge/VIEW-TAMAYANAOFFICIAL-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="View tamayanaofficial Repository" />
 </a>
 
 <br /><br />
