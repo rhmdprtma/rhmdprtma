@@ -2,6 +2,10 @@
 
 <h1>Hi, I'm Tama-ID 👋</h1>
 
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F778BA&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+profile!;If+you+like+it,+give+it+a+star!;Don't+forget+to+follow+me!" alt="Typing SVG" />
+</p>
+
 <h3>Explorer | Builder | Learner</h3>
 
 <img src="https://raw.githubusercontent.com/rhmdprtma/rhmdprtma/main/mr-tamaaa-desk.gif" width="100%" alt="Tama-ID Desk Animation" />
@@ -106,6 +110,10 @@ I grind every single day. No excuses. No days off. My contributions are automate
   <a href="https://github.com/rhmdprtma">
     <img src="https://cdn.simpleicons.org/github/ffffff" width="42" height="42" alt="GitHub" />
   </a>
+</p>
+
+<p align="center">
+  <i>hallo guys di follow follow ya sosmed gua 🫪</i>
 </p>
 
 ---
