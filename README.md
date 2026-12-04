@@ -102,28 +102,24 @@ I'm **Tama-ID**, a technology enthusiast who enjoys exploring, building, and lea
 
 <div align="center">
 
-<a href="https://github.com/rhmdprtma/TamaBotWa">
-  <img src="https://img.shields.io/badge/EXPLORE-MY%20REPOSITORIES-8A2BE2?style=for-the-badge&logo=github" alt="Explore My Repositories" />
-</a>
-
-<br /><br />
-
-### 🎹 PIANO PRO Hybrid Edition
-
-An interactive piano project built for the web.
-
-<a href="https://github.com/rhmdprtma?tab=repositories">
-  <img src="https://img.shields.io/badge/VIEW-PROJECT-181717?style=for-the-badge&logo=github" alt="View Piano Project" />
-</a>
-
-<br /><br />
-
 ### 🤖 TamaBotWa
 
-A WhatsApp bot project with various automation features.
+<img src="https://img.shields.io/badge/WhatsApp-Automation%20Bot-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="TamaBotWa WhatsApp Bot" />
 
-<a href="https://github.com/rhmdprtma?tab=repositories">
-  <img src="https://img.shields.io/badge/VIEW-PROJECT-181717?style=for-the-badge&logo=github" alt="View TamaBotWa Project" />
+<p>
+A WhatsApp bot project with various automation features.
+</p>
+
+<br />
+
+<a href="https://github.com/rhmdprtma/TamaBotWa">
+  <img src="https://img.shields.io/badge/VIEW-TamaBotWa-181717?style=for-the-badge&logo=github&logoColor=white" alt="View TamaBotWa Repository" />
+</a>
+
+<br /><br />
+
+<a href="https://github-readme-stats.vercel.app/api/pin/?username=rhmdprtma&repo=TamaBotWa&theme=tokyonight&hide_border=true">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rhmdprtma&repo=TamaBotWa&theme=tokyonight&hide_border=true" alt="TamaBotWa Repository Card" />
 </a>
 
 <br /><br />
