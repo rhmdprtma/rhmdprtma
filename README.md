@@ -9,7 +9,9 @@
 <br />
 
 <img src="https://komarev.com/ghpvc/?username=rhmdprtma&label=PROFILE+VIEWS&color=8A2BE2&style=for-the-badge" alt="Profile Views" />
-<img src="https://img.shields.io/badge/DAILY-GRIND-ACTIVE-00FF00?style=for-the-badge&logo=github&logoColor=white" alt="Daily Grind Active" />
+
+<img src="https://img.shields.io/badge/DAILY_GRIND-ACTIVE-00FF00?style=for-the-badge&logo=github&logoColor=white" alt="Daily Grind Active" />
+
 <img src="https://img.shields.io/badge/STREAK-AUTO-00FF00?style=for-the-badge&logo=github&logoColor=white" alt="Auto Streak" />
 
 </div>
@@ -86,40 +88,40 @@ I grind every single day. No excuses. No days off. My contributions are automate
 
 <table>
   <tr>
-    <td align="center">
+    <td align="center" width="20%">
       <a href="https://www.instagram.com/mctamaaa">
-        <img src="https://cdn.simpleicons.org/instagram/E4405F" width="35" height="35" alt="Instagram" />
+        <img src="https://cdn.simpleicons.org/instagram/E4405F" width="36" height="36" alt="Instagram" />
       </a>
       <br />
-      <sub>@mctamaaa</sub>
+      <sub><b>@mctamaaa</b></sub>
     </td>
-    <td align="center">
+    <td align="center" width="20%">
       <a href="https://www.tiktok.com/@mctama">
-        <img src="https://cdn.simpleicons.org/tiktok/ffffff" width="35" height="35" alt="TikTok" />
+        <img src="https://cdn.simpleicons.org/tiktok/ffffff" width="36" height="36" alt="TikTok" />
       </a>
       <br />
-      <sub>@mctama</sub>
+      <sub><b>@mctama</b></sub>
     </td>
-    <td align="center">
+    <td align="center" width="20%">
       <a href="https://wa.me/6285393659857?text=hai%20tamaaa">
-        <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="35" height="35" alt="WhatsApp" />
+        <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="42" height="42" alt="WhatsApp" />
       </a>
       <br />
-      <sub>Chat Me</sub>
+      <sub><b>WhatsApp</b></sub>
     </td>
-    <td align="center">
+    <td align="center" width="20%">
       <a href="https://on.soundcloud.com/D6Y0e8IX6a70Tyxytt">
-        <img src="https://cdn.simpleicons.org/soundcloud/FF3300" width="35" height="35" alt="SoundCloud" />
+        <img src="https://cdn.simpleicons.org/soundcloud/FF3300" width="42" height="42" alt="SoundCloud" />
       </a>
       <br />
-      <sub>Tama ID</sub>
+      <sub><b>SoundCloud</b></sub>
     </td>
-    <td align="center">
+    <td align="center" width="20%">
       <a href="https://github.com/rhmdprtma">
-        <img src="https://cdn.simpleicons.org/github/ffffff" width="35" height="35" alt="GitHub" />
+        <img src="https://cdn.simpleicons.org/github/ffffff" width="36" height="36" alt="GitHub" />
       </a>
       <br />
-      <sub>rhmdprtma</sub>
+      <sub><b>GitHub</b></sub>
     </td>
   </tr>
 </table>
