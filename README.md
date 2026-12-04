@@ -85,27 +85,27 @@ I grind every single day. No excuses. No days off. My contributions are automate
 <div align="center">
 
 <a href="https://www.instagram.com/mctamaaa">
-  <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  <img src="https://img.shields.io/badge/Instagram-%40mctamaaa-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
 &nbsp;
 <a href="https://www.tiktok.com/@mctama">
-  <img src="https://img.shields.io/badge/TIKTOK-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
+  <img src="https://img.shields.io/badge/TikTok-%40mctama-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
 </a>
 
-<br /><br />
+<br />
 
 <a href="https://wa.me/6285393659857?text=hai%20tamaaa">
-  <img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  <img src="https://img.shields.io/badge/WhatsApp-Chat_Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
 </a>
 &nbsp;
 <a href="https://on.soundcloud.com/D6Y0e8IX6a70Tyxytt">
-  <img src="https://img.shields.io/badge/SOUNDCLOUD-FF3300?style=for-the-badge&logo=soundcloud&logoColor=white" alt="SoundCloud" />
+  <img src="https://img.shields.io/badge/SoundCloud-Tama_ID-FF3300?style=for-the-badge&logo=soundcloud&logoColor=white" alt="SoundCloud" />
 </a>
 
-<br /><br />
+<br />
 
 <a href="https://github.com/rhmdprtma">
-  <img src="https://img.shields.io/badge/GITHUB-RHMDPRTMA-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Tama-ID" />
+  <img src="https://img.shields.io/badge/GitHub-rhmdprtma-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
 </div>
