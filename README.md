@@ -1,8 +1,8 @@
 <div align="center">
 
-<h1 align="center">I'm Mr.Tamaaa</h1>
+<h1 align="center">I'm Tama-ID</h1>
 
-<img src="https://raw.githubusercontent.com/tamayana/tamayana/main/mr-tamaaa-desk.gif" width="100%" alt="Mr.Tamaaa Desk" />
+<img src="https://raw.githubusercontent.com/rhmdprtma/rhmdprtma/main/mr-tamaaa-desk.gif" width="100%" alt="Tama-ID Desk" />
 
 ---
 
@@ -73,9 +73,9 @@ create one yourself."
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=tamayana&theme=tokyonight&hide_border=true&background=000000" alt="streak" />
+<img src="https://streak-stats.demolab.com?user=rhmdprtma&theme=tokyonight&hide_border=true&background=000000" alt="streak" />
 <br/><br/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tamayana&theme=tokyonight" alt="profile" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rhmdprtma&theme=tokyonight" alt="profile" />
 
 </div>
 
@@ -83,7 +83,7 @@ create one yourself."
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/tamayana/tamayana/output/github-contribution-grid-snake.svg" alt="snake" />
+<img src="https://raw.githubusercontent.com/rhmdprtma/rhmdprtma/output/github-contribution-grid-snake.svg" alt="snake" />
 
 </div>
 
