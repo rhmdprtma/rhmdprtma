@@ -9,6 +9,8 @@
 <br />
 
 <img src="https://komarev.com/ghpvc/?username=rhmdprtma&label=PROFILE+VIEWS&color=8A2BE2&style=for-the-badge" alt="Profile Views" />
+<img src="https://img.shields.io/badge/DAILY-GRIND-ACTIVE-00FF00?style=for-the-badge&logo=github&logoColor=white" alt="Daily Grind Active" />
+<img src="https://img.shields.io/badge/STREAK-AUTO-00FF00?style=for-the-badge&logo=github&logoColor=white" alt="Auto Streak" />
 
 </div>
 
@@ -47,6 +49,26 @@ I'm **Tama-ID**, a technology enthusiast who enjoys exploring, building, and lea
 - 🛠️ Building tools and experimenting with ideas
 - 🌱 Always learning something new
 - 🚀 Turning ideas into real projects
+
+---
+
+## 🔥 DAILY GRIND
+
+<div align="center">
+
+### Auto Commit Every Day - No Days Off
+
+</div>
+
+I grind every single day. No excuses. No days off. My contributions are automated to keep the streak alive while I keep learning and building.
+
+- 🤖 Auto commit at 07:00 WIB every morning
+- 🤖 Auto commit at 19:00 WIB every evening
+- 📈 2 contributions every day, automatically
+- 🟩 365 days of green, non-stop
+- ⚡ Powered by GitHub Actions
+
+> "Consistency beats motivation. I show up every day, even when I don't feel like it."
 
 ---
 
