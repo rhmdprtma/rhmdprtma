@@ -7,16 +7,16 @@
 ---
 
 <p align="center">
-  <img src="./java.gif" width="450" />
+  <img src="https://raw.githubusercontent.com/rhmdprtma/rhmdprtma/main/java.gif" width="100%" style="max-width: 450px;" />
 </p>
 
-___
+---
 
 ### 💻 CURRENTLY CODING
 
 <div align="center">
 
-<img src="mr_tamaaa_typing.gif" width="600" alt="Mr.Tamaaa typing animation" />
+<img src="https://raw.githubusercontent.com/rhmdprtma/rhmdprtma/main/mr_tamaaa_typing.gif" width="100%" style="max-width: 600px;" alt="Mr.Tamaaa typing animation" />
 
 </div>
 
@@ -26,14 +26,9 @@ ___
 
 </div>
 
-<pre><code>"What hackers do is explore technology and experiment with it 
-in ways that many people have never even imagined. They also 
-possess a strong desire to share this information with others—
-explaining it to people whose only qualification might be a 
-genuine eagerness to learn. If you cannot find a path, 
-create one yourself."
-— Mr.Tamaaa
-</code></pre>
+> "What hackers do is explore technology and experiment with it in ways that many people have never even imagined. They also possess a strong desire to share this information with others — explaining it to people whose only qualification might be a genuine eagerness to learn. If you cannot find a path, create one yourself."
+>
+> — Mr.Tamaaa
 
 ---
 
@@ -41,11 +36,11 @@ create one yourself."
 
 <div align="center">
 
-<a href="https://www.instagram.com/mctamaaa?exln=MWFrMG11M2lxOWlldg%3D%3D&utm_source=qr">
+<a href="https://www.instagram.com/mctamaaa">
   <img src="https://cdn.simpleicons.org/instagram/E4405F" width="28" height="28" alt="IG" />
 </a>
 &nbsp;&nbsp;
-<a href="https://www.tiktok.com/@mctama?_r=1&_t=ZS-9B5NKXr9cCP">
+<a href="https://www.tiktok.com/@mctama">
   <img src="https://cdn.simpleicons.org/tiktok/000000" width="28" height="28" alt="TikTok" />
 </a>
 &nbsp;&nbsp;
