@@ -84,29 +84,45 @@ I grind every single day. No excuses. No days off. My contributions are automate
 
 <div align="center">
 
-<a href="https://www.instagram.com/mctamaaa">
-  <img src="https://cdn.simpleicons.org/instagram/E4405F" width="55" height="55" alt="Instagram" />
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.tiktok.com/@mctama">
-  <img src="https://cdn.simpleicons.org/tiktok/ffffff" width="55" height="55" alt="TikTok" />
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://wa.me/6285393659857?text=hai%20tamaaa">
-  <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="55" height="55" alt="WhatsApp" />
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://on.soundcloud.com/D6Y0e8IX6a70Tyxytt">
-  <img src="https://cdn.simpleicons.org/soundcloud/FF3300" width="55" height="55" alt="SoundCloud" />
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/rhmdprtma">
-  <img src="https://cdn.simpleicons.org/github/ffffff" width="55" height="55" alt="GitHub" />
-</a>
-
-<br />
-
-`@mctamaaa` &nbsp;&nbsp;&nbsp;&nbsp; `@mctama` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `Chat Me` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `Tama ID` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `rhmdprtma`
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://www.instagram.com/mctamaaa">
+        <img src="https://cdn.simpleicons.org/instagram/E4405F" width="35" height="35" alt="Instagram" />
+      </a>
+      <br />
+      <sub>@mctamaaa</sub>
+    </td>
+    <td align="center">
+      <a href="https://www.tiktok.com/@mctama">
+        <img src="https://cdn.simpleicons.org/tiktok/ffffff" width="35" height="35" alt="TikTok" />
+      </a>
+      <br />
+      <sub>@mctama</sub>
+    </td>
+    <td align="center">
+      <a href="https://wa.me/6285393659857?text=hai%20tamaaa">
+        <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="35" height="35" alt="WhatsApp" />
+      </a>
+      <br />
+      <sub>Chat Me</sub>
+    </td>
+    <td align="center">
+      <a href="https://on.soundcloud.com/D6Y0e8IX6a70Tyxytt">
+        <img src="https://cdn.simpleicons.org/soundcloud/FF3300" width="35" height="35" alt="SoundCloud" />
+      </a>
+      <br />
+      <sub>Tama ID</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/rhmdprtma">
+        <img src="https://cdn.simpleicons.org/github/ffffff" width="35" height="35" alt="GitHub" />
+      </a>
+      <br />
+      <sub>rhmdprtma</sub>
+    </td>
+  </tr>
+</table>
 
 </div>
 
